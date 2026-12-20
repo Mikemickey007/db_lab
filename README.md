@@ -1,2 +1,13 @@
 # db_lab
-This repository is created for submitting database work
+
+# File upload test
+
+This repository was created for Experiment 12.
+
+## Uploaded files
+- Experiment12.sql: Contains SQL commands used in the experiment.
+- Test lab 12.txt: A text file used to practice uploading files to GitHub.
+
+## Update
+The test.txt file was updated by adding a new sentence.
+This change was committed to the main branch.
