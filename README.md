@@ -11,3 +11,7 @@ This repository was created for Experiment 12.
 ## Update
 The test.txt file was updated by adding a new sentence.
 This change was committed to the main branch.
+
+##  Second Update
+The new file was updated for the purpose of experimental task.
+This change was also committed to the main branch.
